@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Personel paneli</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/panel.css">
+  <script type="module" src="/panel/panel.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <div class="offline-bar" id="offline" hidden role="status">Sunucuyla bağlantı koptu. Yeniden bağlanılıyor…</div>
+  <header class="brandbar topbar on-inverse">
+    <div class="brandbar__inner">
+      <span class="wordmark"><span class="wordmark__mark" aria-hidden="true"></span><span class="wordmark__name" id="office-name">Personel paneli</span></span>
+      <nav class="nav" aria-label="Panel bölümleri">
+        <a href="#bugun" data-view="bugun">Bugün</a>
+        <a href="#ayarlar" data-view="ayarlar">Ayarlar</a>
+        <a href="#ozet" data-view="ozet">Gün sonu</a>
+        <a href="#kayitlar" data-view="kayitlar">İşlem kaydı</a>
+        <a href="/" target="_blank" rel="noopener">Müşteri sayfası</a>
+      </nav>
+      <div class="userbox">
+        <span class="userbox__name" id="user-name"></span>
+        <button type="button" class="btn btn--ghost btn--sm" id="logout">Çıkış yap</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container-wide panel-main" tabindex="-1">
+    <div class="panel-alerts" id="alerts"></div>
+    <div id="view">
+      <div class="stack">
+        <div class="skeleton skeleton--title"></div>
+        <div class="skeleton skeleton--card"></div>
+        <div class="skeleton skeleton--card"></div>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="dialog" id="dlg" aria-labelledby="dlg-title">
+    <div class="dialog__body" id="dlg-body"></div>
+  </dialog>
+</body>
+</html>

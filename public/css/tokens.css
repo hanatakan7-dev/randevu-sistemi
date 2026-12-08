@@ -1,0 +1,153 @@
+/* Tasarım sistemi değişkenleri — kaynak: docs/tasarim-sistemi.md
+   Bileşenler yalnızca semantik (--color-*, --text-*, --space-*) değişkenleri kullanır. */
+:root {
+  /* Ham değerler */
+  --navy-1: #f5f7fb;
+  --navy-2: #eef2f8;
+  --navy-3: #e3e9f3;
+  --navy-4: #d5deec;
+  --navy-6: #c9d3e3;
+  --navy-8: #7d8aa3;
+  --navy-9: #13284d;
+  --navy-10: #0f1f3d;
+  --navy-11: #4a5a75;
+  --navy-12: #0f1f3d;
+  --navy-13: #0a1630;
+  --gold-2: #fbf6e6;
+  --gold-9: #d4af37;
+  --gold-10: #e0bd4a;
+  --gold-11: #8a6a12;
+  --white: #ffffff;
+
+  --green-2: #eaf5ee;
+  --green-6: #a9d4b8;
+  --green-9: #1f6f43;
+  --green-11: #1d6b40;
+  --amber-2: #fdf3e1;
+  --amber-6: #ebc78a;
+  --amber-9: #9a5b00;
+  --amber-11: #8a5200;
+  --red-2: #fdecea;
+  --red-6: #f1b2ab;
+  --red-9: #b42318;
+  --red-11: #b42318;
+
+  /* Yüzeyler */
+  --color-bg-page: var(--navy-1);
+  --color-bg-surface: var(--white);
+  --color-bg-sunken: var(--navy-2);
+  --color-bg-subtle: var(--navy-2);
+  --color-bg-hover: var(--navy-3);
+  --color-bg-selected: var(--navy-3);
+  --color-bg-inverse: var(--navy-10);
+  --color-bg-inverse-raised: var(--navy-9);
+  --color-bg-scrim: rgb(10 22 48 / 0.55);
+
+  /* Metin */
+  --color-text-primary: var(--navy-12);
+  --color-text-secondary: var(--navy-11);
+  --color-text-disabled: var(--navy-8);
+  --color-text-inverse: var(--white);
+  --color-text-inverse-secondary: var(--navy-6);
+  --color-text-highlight: var(--gold-9);
+  --color-text-on-accent: var(--white);
+
+  /* Kenarlıklar */
+  --color-border-subtle: var(--navy-4);
+  --color-border: var(--navy-6);
+  --color-border-strong: var(--navy-8);
+  --color-border-focus: var(--navy-9);
+  --color-separator: var(--navy-4);
+  --color-border-highlight: var(--gold-9);
+
+  /* Vurgu (lacivert) */
+  --color-accent-subtle: var(--navy-3);
+  --color-accent-border: var(--navy-9);
+  --color-accent-solid: var(--navy-9);
+  --color-accent-solid-hover: var(--navy-13);
+  --color-accent-text: var(--navy-9);
+
+  /* Durumlar */
+  --color-success-subtle: var(--green-2);
+  --color-success-border: var(--green-6);
+  --color-success-solid: var(--green-9);
+  --color-success-text: var(--green-11);
+  --color-warning-subtle: var(--amber-2);
+  --color-warning-border: var(--amber-6);
+  --color-warning-solid: var(--amber-9);
+  --color-warning-text: var(--amber-11);
+  --color-danger-subtle: var(--red-2);
+  --color-danger-border: var(--red-6);
+  --color-danger-solid: var(--red-9);
+  --color-danger-text: var(--red-11);
+  --color-info-subtle: var(--navy-3);
+  --color-info-border: var(--navy-6);
+  --color-info-text: var(--navy-9);
+  --color-gold-subtle: var(--gold-2);
+  --color-gold-text: var(--gold-11);
+
+  /* Yazı */
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --text-display: 3rem;
+  --text-title-lg: 2rem;
+  --text-title: 1.375rem;
+  --text-title-sm: 1.125rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-caption: 0.8125rem;
+  --text-overline: 0.75rem;
+
+  /* Boşluk */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --gutter: var(--space-4);
+
+  /* Köşe */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* Gölge */
+  --shadow-card: 0 0 0 1px rgb(15 31 61 / 0.06), 0 1px 2px rgb(15 31 61 / 0.06), 0 2px 8px rgb(15 31 61 / 0.04);
+  --shadow-raised: 0 0 0 1px rgb(15 31 61 / 0.08), 0 4px 12px rgb(15 31 61 / 0.10), 0 12px 32px rgb(15 31 61 / 0.08);
+
+  /* Hareket */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* İkon boyutları */
+  --icon-sm: 1rem;
+  --icon-md: 1.25rem;
+  --icon-lg: 1.5rem;
+
+  /* Boyutlar */
+  --control-h: 3rem;
+  --tap-min: 2.75rem;
+  --content-narrow: 35rem;
+  --content-wide: 80rem;
+}
+
+@media (min-width: 48rem) {
+  :root { --gutter: var(--space-6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

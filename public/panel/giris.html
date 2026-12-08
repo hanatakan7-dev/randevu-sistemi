@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Personel girişi</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/panel.css">
+  <script type="module" src="/panel/giris.js"></script>
+</head>
+<body class="login-body">
+  <main class="login" id="main">
+    <div class="login__brand on-inverse">
+      <span class="wordmark"><span class="wordmark__mark" aria-hidden="true"></span><span class="wordmark__name">Personel paneli</span></span>
+    </div>
+    <div class="card login__card">
+      <h1 class="t-title" id="title">Giriş yapın</h1>
+      <p class="t-body-sm t-secondary" id="subtitle">Randevuları ve sırayı yönetmek için kullanıcı adınızı ve şifrenizi girin.</p>
+      <div id="notice" role="alert"></div>
+      <form id="form" class="form-grid" novalidate>
+        <div class="field">
+          <label class="field__label" for="username">Kullanıcı adı</label>
+          <input class="input" id="username" name="username" autocomplete="username" required autocapitalize="none" spellcheck="false">
+        </div>
+        <div class="field">
+          <label class="field__label" for="password">Şifre</label>
+          <input class="input" id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="pw-hint">
+          <p class="field__hint" id="pw-hint" hidden>En az 12 karakter; harf ve rakam içersin. Kullanıcı adınızı içermesin.</p>
+        </div>
+        <div class="field" id="confirm-field" hidden>
+          <label class="field__label" for="password2">Şifre (tekrar)</label>
+          <input class="input" id="password2" name="password2" type="password" autocomplete="new-password">
+        </div>
+        <button class="btn btn--primary btn--block" type="submit" id="submit">Giriş yap</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

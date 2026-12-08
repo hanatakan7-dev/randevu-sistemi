@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="i18n-title" content="meta.titleManage">
+  <meta name="theme-color" content="#0f1f3d">
+  <meta name="robots" content="noindex">
+  <title>Randevum</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/musteri.css">
+  <script type="module" src="/randevu/yonet.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">İçeriğe geç</a>
+  <div class="offline-bar" id="offline" hidden role="status"></div>
+  <header class="brandbar on-inverse">
+    <div class="brandbar__inner container-narrow-inner">
+      <a class="wordmark" href="/"><span class="wordmark__mark" aria-hidden="true"></span><span class="wordmark__name" id="office-name">&nbsp;</span></a>
+      <div class="langswitch" data-langswitch></div>
+    </div>
+  </header>
+  <main id="main" class="container-narrow page" tabindex="-1">
+    <div id="app">
+      <div class="stack">
+        <div class="skeleton skeleton--title"></div>
+        <div class="skeleton skeleton--card"></div>
+      </div>
+    </div>
+  </main>
+  <dialog class="dialog" id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+    <div class="dialog__body">
+      <h2 class="t-title-sm" id="confirm-title"></h2>
+      <p class="t-body-sm t-secondary" id="confirm-body"></p>
+      <div class="dialog__actions">
+        <button type="button" class="btn btn--secondary" id="confirm-no"></button>
+        <button type="button" class="btn btn--danger" id="confirm-yes"></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

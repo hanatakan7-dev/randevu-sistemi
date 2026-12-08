@@ -1,0 +1,36 @@
+# Bağımlılıklar / Dependencies
+node_modules/
+
+# Ortam değişkenleri / Environment (gizli bilgiler burada)
+.env
+.env.*
+!.env.example
+
+# Veritabanı, yedekler ve yüklenen dosyalar / Database, backups, uploads
+data/
+yedek/
+uploads/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Build çıktıları / Build output
+dist/
+build/
+out/
+coverage/
+
+# Loglar / Logs
+logs/
+*.log
+npm-debug.log*
+
+# Geçici ve editör dosyaları / Temp & editor files
+docs/ekranlar/_tmp/
+.claude/
+skills-lock.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

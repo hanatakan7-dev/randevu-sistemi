@@ -1,0 +1,9 @@
+.ft { padding-block: var(--space-8) var(--space-16); display: grid; gap: var(--space-5); }
+.ft-block { display: grid; gap: var(--space-3); padding: var(--space-6); border-radius: var(--radius-lg); background: var(--color-bg-surface); box-shadow: var(--shadow-card); border: 1px solid transparent; }
+.ft-big { font-size: clamp(1.25rem, 3vw, 2rem); line-height: 1.4; letter-spacing: 0.02em; word-spacing: 0.15em; }
+.ft-sample { font-size: var(--text-body); max-width: 65ch; }
+.ft-w400 { font-weight: 400; } .ft-w500 { font-weight: 500; } .ft-w600 { font-weight: 600; } .ft-w700 { font-weight: 700; }
+.ft-w400, .ft-w500, .ft-w600, .ft-w700 { font-size: var(--text-title-sm); font-variant-numeric: tabular-nums; }
+.ft-inverse { background: var(--color-bg-inverse); color: var(--color-text-inverse); }
+.ft-code { font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 700; color: var(--color-text-highlight); font-variant-numeric: tabular-nums; }
+.ft-serif .ft-big { font-family: var(--font-display); font-weight: 600; }

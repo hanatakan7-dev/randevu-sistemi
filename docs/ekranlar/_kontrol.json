@@ -1,0 +1,280 @@
+[
+  {
+    "name": "01-hizmet-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "01-hizmet-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "01-hizmet-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "01-hizmet-tablet-tr.png",
+    "problems": []
+  },
+  {
+    "name": "01-hizmet-masaustu-tr.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-tablet-tr.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-masaustu-tr.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-canli-doldu-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-canli-doldu-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "02-saat-canli-doldu-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "03-bilgiler-hata-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "03-bilgiler-hata-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "03-bilgiler-hata-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "03-bilgiler-hata-tablet-tr.png",
+    "problems": []
+  },
+  {
+    "name": "03-bilgiler-hata-masaustu-tr.png",
+    "problems": []
+  },
+  {
+    "name": "04-onay-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "04-onay-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "04-onay-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "04-onay-tablet-tr.png",
+    "problems": []
+  },
+  {
+    "name": "04-onay-masaustu-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-tablet-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-masaustu-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-saat-degistir-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-iptal-onayi-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-iptal-edildi-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-iptal-edildi-tel-ru.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-iptal-edildi-tel-tk.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-tamamlandi-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "05-randevum-gecersiz-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "06-cevrimdisi-tel-tr.png",
+    "problems": []
+  },
+  {
+    "name": "07-panel-giris-tel.png",
+    "problems": []
+  },
+  {
+    "name": "07-panel-giris-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "07-panel-giris-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "07-panel-giris-hata-tel.png",
+    "problems": []
+  },
+  {
+    "name": "07-panel-erisim-yok-tel.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-bugun-tel.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-bugun-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-bugun-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-bugun-tumu-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-wa-menu-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "08-panel-canli-bildirim-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-genel-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-kurallar-tel.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-kurallar-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-kurallar-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-saatler-tel.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-saatler-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-saatler-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-kapali-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-hizmetler-tel.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-hizmetler-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-hizmetler-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-sablonlar-masaustu.png",
+    "problems": [
+      "doldurulmamış yer tutucu: {kod}, {saat}, {tarih}, {hizmet}, {adres}, {ofis}"
+    ]
+  },
+  {
+    "name": "10-ayarlar-whatsapp-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-erisim-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-guvenlik-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "10-ayarlar-yedek-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "11-panel-ozet-tel.png",
+    "problems": []
+  },
+  {
+    "name": "11-panel-ozet-tablet.png",
+    "problems": []
+  },
+  {
+    "name": "11-panel-ozet-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "12-panel-kayitlar-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "14-yazi-testi-masaustu.png",
+    "problems": []
+  },
+  {
+    "name": "14-yazi-testi-tel.png",
+    "problems": []
+  }
+]
